@@ -1,0 +1,27 @@
+{
+  "name": "office-ar-walkthrough",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host",
+    "model": "node scripts/optimize-glb.mjs",
+    "model:inspect": "gltf-transform inspect public/office.glb"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "three-mesh-bvh": "^0.9.18"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@types/three": "^0.187.0",
+    "draco3dgltf": "^1.5.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

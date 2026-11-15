@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#1b2530" />
+    <meta name="description" content="First-person AR/VR walkthrough of the NOVA modern office interior." />
+    <title>NOVA Office Walkthrough</title>
+    <link rel="preload" href="/office.glb" as="fetch" type="model/gltf-binary" crossorigin />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2530'/%3E%3Cpath d='M9 23V9l14 14V9' stroke='%237fe3ff' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="3D office walkthrough"></canvas>
+
+    <div id="hud">
+      <div id="loader" class="glass" role="status" aria-live="polite">
+        <div class="brand"><span class="logo">N</span> NOVA Office</div>
+        <div class="bar"><span id="bar-fill"></span></div>
+        <div id="loader-text">Loading office… 0%</div>
+      </div>
+
+      <header class="topbar">
+        <div class="title glass"><span class="logo">N</span><span>NOVA&nbsp;Office</span></div>
+        <nav id="rooms" class="glass pills" aria-label="Jump to room"></nav>
+      </header>
+
+      <div class="actions">
+        <button id="btn-vr" class="glass chip" hidden>VR</button>
+        <button id="btn-ar" class="glass chip" hidden>AR</button>
+        <button id="btn-gyro" class="glass chip" hidden title="Gyroscope look">Gyro</button>
+        <button id="btn-lock" class="glass chip" hidden title="Lock mouse look (Esc to release)">Mouse lock</button>
+        <button id="btn-help" class="glass chip icon" aria-label="Controls" title="Controls">?</button>
+      </div>
+      <button id="btn-exit-xr" class="glass chip">Exit</button>
+
+      <aside id="help" class="glass panel" hidden>
+        <h2>Controls</h2>
+        <div class="group desktop">
+          <h3>Desktop</h3>
+          <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows — walk · <kbd>Shift</kbd> — run</p>
+          <p>Drag — look around · double-click — mouse lock</p>
+        </div>
+        <div class="group mobile">
+          <h3>Mobile</h3>
+          <p>Left thumb — virtual joystick (push fully to jog)</p>
+          <p>Right side — drag to look · <b>Gyro</b> — tilt the phone to look</p>
+        </div>
+        <div class="group">
+          <h3>VR / AR</h3>
+          <p>Left stick — walk · right stick — snap turn</p>
+          <p>Trigger or tap the floor — teleport · or just walk physically</p>
+        </div>
+        <p class="muted">Room pills glide you straight to each zone.</p>
+      </aside>
+
+      <div id="joystick" aria-hidden="true"><div class="knob"></div></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
