@@ -30,7 +30,7 @@ npm run build      # tsc + vite build -> dist/
 ### Regenerating the model
 
 1. In Unity (project with `com.unity.cloud.gltfast`), run **Tools → Build & Export Office Interior**
-   (`Assets/Editor/BuildOfficeInterior.cs`). It rebuilds the `OfficeInterior` hierarchy and exports
+   (`Assets/Editor/BuildOfficeInterior.cs` — a copy lives in [`unity/Editor/`](unity/Editor/BuildOfficeInterior.cs); its asmdef must reference `glTFast` and `glTFast.Export`). It rebuilds the `OfficeInterior` hierarchy and exports
    `public/office.glb` here.
 2. `npm run model` — runs `gltf-transform optimize` (dedup/flatten/join/weld/prune), applies Draco with
    16-bit positions and re-attaches the `Spawn_*` waypoint nodes that pruning would otherwise drop.
