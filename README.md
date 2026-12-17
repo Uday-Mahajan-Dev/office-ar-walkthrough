@@ -1,7 +1,9 @@
-# NOVA Office — AR/VR Walkthrough
+# NOVA Office: AR and VR Walkthrough
 
-A zero-lag, first-person walkthrough of a procedurally built modern office (18 m × 14 m, 3.2 m ceiling),
+A low latency, first person walkthrough of a procedurally built modern office (18 m × 14 m, 3.2 m ceiling),
 built in Unity and rendered on the web with Three.js. Works on phones, desktops and WebXR headsets.
+
+**Technology:** Unity (C#), glTFast, Three.js, three mesh bvh, WebXR, TypeScript, Vite, Draco, Vercel
 
 - **5 zones**: Reception & lobby, open workstation hub (6 desks in two pods), glass conference room,
   executive cabin, corner pantry.
