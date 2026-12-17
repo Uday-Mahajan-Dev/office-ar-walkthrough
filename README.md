@@ -3,6 +3,8 @@
 A low latency, first person walkthrough of a procedurally built modern office (18 m × 14 m, 3.2 m ceiling),
 built in Unity and rendered on the web with Three.js. Works on phones, desktops and WebXR headsets.
 
+**Live demo:** [office-ar-walkthrough.vercel.app](https://office-ar-walkthrough.vercel.app)
+
 **Technology:** Unity (C#), glTFast, Three.js, three mesh bvh, WebXR, TypeScript, Vite, Draco, Vercel
 
 - **5 zones**: Reception & lobby, open workstation hub (6 desks in two pods), glass conference room,
